@@ -46,6 +46,4 @@ class sphere: public hittable
 
 };
 
-
-
 #endif
